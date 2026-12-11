@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pushti Oshxona</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,700;1,700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="yorqin.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-ichi">
+            <a href="#" class="logo"><span class="logo-belgi">🧁</span>Pushti <i>Oshxona</i></a>
+            <nav class="nav">
+                <a href="#" class="aktiv">Bosh sahifa</a>
+                <a href="#retseptlar">Retseptlar</a>
+                <a href="#retseptlar" id="sevimli-tugma">Sevimlilar <span class="son" id="sevimli-son">0</span></a>
+                <a href="#aloqa">Aloqa</a>
+            </nav>
+            <input type="text" class="qidiruv" id="qidiruv" placeholder="🔍 Retsept qidirish...">
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-ichi">
+            <div>
+                <span class="eyebrow">💗 Qizlar uchun retseptlar olami</span>
+                <h1>Shirin hayot <em>o'z oshxonangdan</em> boshlanadi</h1>
+                <p>Oson, mazali va chiroyli retseptlar. Nonushtadan tortib bayram tortigacha — hammasi bir joyda.</p>
+                <a href="#retseptlar" class="btn">Retseptlarni ko'rish</a>
+                <div class="raqamlar">
+                    <div><b>12+</b>retsept</div>
+                    <div><b>15k</b>obunachi</div>
+                    <div><b>4.9★</b>o'rtacha baho</div>
+                </div>
+            </div>
+            <div class="doira">🧁</div>
+        </div>
+    </section>
+
+    <section class="container bolim">
+        <span class="eyebrow">Kategoriyalar</span>
+        <h2>Bugun nima <em>pishiramiz?</em></h2>
+        <div class="kategoriyalar" id="kategoriyalar"></div>
+    </section>
+
+    <section class="container bolim" id="retseptlar">
+        <span class="eyebrow">Eng sevimlilar</span>
+        <h2 id="sarlavha">Mashhur <em>retseptlar</em></h2>
+        <div class="kartalar" id="kartalar"></div>
+        <p class="bosh" id="bosh">Hech narsa topilmadi 🔍</p>
+    </section>
+
+    <section class="container bolim">
+        <div class="banner">
+            <div>
+                <h2>Shirin yangiliklarni <em>birinchi bo'lib</em> oling 💌</h2>
+                <p>Har juma eng yaxshi 5 ta retseptni pochtangizga oling.</p>
+            </div>
+            <form class="obuna" id="obuna">
+                <input type="email" placeholder="Email manzilingiz" required>
+                <button type="submit">Obuna bo'lish</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer" id="aloqa">
+        <div class="container footer-ichi">
+            <div>
+                <a href="#" class="logo"><span class="logo-belgi">🧁</span>Pushti <i>Oshxona</i></a>
+                <p>Har kuni yangi, mazali va chiroyli retseptlar 💗</p>
+            </div>
+            <div>
+                <h4>Aloqa</h4>
+                <p>📍 Toshkent sh., Yunusobod tumani</p>
+                <p>📞 +998 90 123 45 67</p>
+                <p>✉️ salom@pushtioshxona.uz</p>
+            </div>
+            <div>
+                <h4>Ijtimoiy tarmoqlar</h4>
+                <p>📸 Instagram · ✈️ Telegram · ▶️ YouTube</p>
+            </div>
+        </div>
+        <p class="container mualliflik">© 2026 Pushti Oshxona. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="yorqin.js"></script>
+</body>
+</html>

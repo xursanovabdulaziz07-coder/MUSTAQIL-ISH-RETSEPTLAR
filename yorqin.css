@@ -1,0 +1,242 @@
+:root {
+    --pushti: #ff5c97;
+    --och: #ffe8f2;
+    --fon: #fff7fa;
+    --matn: #3d1430;
+    --kulrang: #9a6b86;
+    --gradient: linear-gradient(135deg, #ff7aac, #ff4f8b, #e8457f);
+    --soya: 0 14px 34px rgba(255, 92, 151, 0.15);
+}
+
+* { margin: 0; padding: 0; 
+    box-sizing: border-box; 
+}
+body { font-family: "Poppins", sans-serif; 
+    background: var(--fon); 
+    color: var(--matn); 
+}
+a { color: inherit; 
+    text-decoration: none; 
+}
+h1, h2, h3 { font-family: "Lora", serif; 
+}
+em { color: 
+     var(--pushti);
+ }
+.container { max-width: 1180px; 
+             margin: 0 auto;
+             padding: 0 24px; 
+}
+.header { position: sticky; 
+          top: 0; z-index: 10;
+          background: rgba(255, 247, 250, 0.95);
+          border-bottom: 1px solid var(--och); 
+}
+.header-ichi { display: flex; 
+               align-items: center; 
+               gap: 24px; 
+               height: 72px; 
+}
+.logo { display: flex; 
+        align-items: center; 
+        gap: 10px; 
+        font-family: "Lora", serif; 
+        font-weight: 700; 
+        font-size: 20px; 
+        margin-right: auto; 
+}
+.logo i { color: var(--pushti); 
+}
+.logo-belgi { width: 40px; 
+              height: 40px; 
+              border-radius: 12px; 
+              background: var(--gradient); 
+              display: grid; 
+              place-items: center; 
+}
+.nav a { padding: 8px 16px; 
+         border-radius: 99px; 
+         font-size: 14px; 
+}
+.nav a.aktiv, 
+.nav a:hover { background: var(--gradient);
+             color: #fff; 
+}
+.son { background: var(--pushti);
+       color: #fff; 
+       font-size: 10px; 
+       padding: 1px 6px;
+        border-radius: 99px; 
+}
+.qidiruv { width: 220px; 
+           padding: 10px 16px; 
+           border: 1px solid #ffd1e4; 
+           border-radius: 99px; 
+           outline: none; 
+           font-family: inherit; 
+}
+.hero { background: radial-gradient(circle at 85% 30%, #ffd1e4, transparent 45%); 
+}
+.hero-ichi { display: grid; 
+             grid-template-columns: 1.2fr 1fr; 
+             align-items: center; 
+             gap: 40px; 
+             padding: 70px 24px; 
+}
+.eyebrow { display: inline-block; 
+        background: var(--och); 
+        color: #c42a63; 
+        font-size: 12px; 
+        font-weight: 600; 
+        padding: 5px 12px; 
+        border-radius: 99px; 
+        margin-bottom: 14px; 
+}
+h1 { font-size: 56px; 
+     line-height: 1.1; 
+     margin-bottom: 18px; 
+}
+.hero p { color: var(--kulrang); 
+          max-width: 460px; 
+          margin-bottom: 28px; 
+}
+.btn { display: inline-block; 
+       background: var(--gradient); 
+       color: #fff; 
+       font-weight: 600; 
+       padding: 14px 28px; 
+       border-radius: 99px; 
+       box-shadow: var(--soya); 
+}
+.raqamlar { display: flex; 
+            gap: 40px; 
+            margin-top: 34px; 
+            font-size: 12px; 
+            color: var(--kulrang); 
+}
+.raqamlar b { display: block; 
+              font-family: "Lora", serif; 
+              font-size: 28px; 
+              color: var(--pushti); 
+}
+.doira { width: 360px; height: 360px; 
+         margin: auto; 
+         border-radius: 50%; 
+         background: var(--gradient); 
+         display: grid; 
+         place-items: center; 
+         font-size: 160px; 
+         box-shadow: 0 30px 70px rgba(255, 79, 139, 0.35); 
+         animation: suzish 4s ease-in-out infinite; 
+}
+@keyframes suzish { 50% { transform: 
+           translateY(-14px); } 
+}
+.bolim { padding-top: 70px; 
+}
+h2 { font-size: 38px; 
+     margin-bottom: 28px;
+ }
+.kategoriyalar { display: grid; 
+                 grid-template-columns: repeat(6, 1fr); 
+                 gap: 16px; 
+}
+.kategoriya { background: #fff; 
+              border: 2px solid var(--och); 
+              border-radius: 18px; 
+              padding: 20px 10px; 
+              text-align: center; 
+              cursor: pointer; 
+              font-family: inherit; 
+              font-size: 14px; 
+              color: var(--matn); 
+}
+.kategoriya span { display: block; 
+                   font-size: 28px; 
+                   margin-bottom: 8px; 
+}
+.kategoriya.aktiv, 
+.kategoriya:hover { border-color: var(--pushti); 
+                    box-shadow: var(--soya); 
+}
+.kartalar { display: grid; 
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 26px; 
+}
+.karta { background: #fff; 
+         border-radius: 20px; 
+         overflow: hidden; 
+         box-shadow: var(--soya); 
+         transition: transform 0.25s; 
+}
+.karta:hover { transform: translateY(-6px); 
+}
+.karta-rasm { position: relative; 
+              height: 180px; 
+              background: linear-gradient(160deg, #ffd1e4, #ff8fb8); 
+              display: grid; 
+              place-items: center; 
+              font-size: 76px; 
+}
+.yurak { position: absolute; 
+         top: 14px; 
+         right: 14px; 
+         width: 38px; 
+         height: 38px; 
+         border: none; 
+         border-radius: 50%; 
+         background: #fff; 
+         color: var(--pushti); 
+         font-size: 16px; 
+         cursor: pointer; 
+}
+.yurak.tanlangan { background: var(--pushti); 
+                   color: #fff; 
+}
+.teg { position: absolute; 
+       left: 14px; 
+       bottom: 14px; 
+       background: #fff; 
+       color: #c42a63; 
+       font-size: 11px; 
+       font-weight: 600; 
+       padding: 4px 10px; 
+       border-radius: 99px; 
+}
+.karta-tana { padding: 18px 20px 20px; 
+} 
+.karta-tana h3 { font-size: 19px; 
+                 margin-bottom: 6px; 
+}
+.karta-tana p { font-size: 13px; 
+                color: var(--kulrang); 
+                margin-bottom: 14px; 
+}
+.meta { display: flex; 
+        gap: 14px; 
+        font-size: 12px; 
+        padding-top: 14px; 
+        border-top: 1.5px dashed #ffd1e4; 
+}
+.meta b { margin-left: auto; 
+         color: var(--pushti); 
+}
+.bosh { display: none; 
+        text-align: center; 
+        color: var(--kulrang); 
+        padding: 40px; 
+}
+.banner { display: grid; 
+          grid-template-columns: 1.2fr 1fr; 
+          align-items: center; 
+          gap: 30px; 
+          background: var(--gradient); 
+          color: #fff; 
+          border-radius: 28px; 
+          padding: 50px; 
+          margin-bottom: 70px; 
+.banner h2,
+.banner em {
+    color: #fff;
+    margin-bottom: 0;
+}
